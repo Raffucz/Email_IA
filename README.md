@@ -76,3 +76,7 @@ ollama list
 - A senha de app pode ser revogada nas configuracoes de seguranca da conta Google.
 - O webhook pode ser revogado nas configuracoes do canal no Discord.
 - Revogue imediatamente credenciais que tenham sido expostas antes deste projeto ser publicado.
+
+
+<img width="658" height="459" alt="image" src="https://github.com/user-attachments/assets/7c1a1e09-43bc-418e-a07f-08d14d899348" />
+
